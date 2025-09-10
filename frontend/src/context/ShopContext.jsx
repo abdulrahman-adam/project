@@ -10,7 +10,7 @@ export const ShopContext = createContext();
 
 const ShopContextProvider = (props) => {
     const currency = "€";
-    const delivery_fee = 10;
+    const delivery_fee = 5;
     // The URL const
     const backendUrl = import.meta.env.VITE_BACKEND_URL
     // The instance of useNavigate

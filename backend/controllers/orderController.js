@@ -7,9 +7,9 @@ import userModel from "../models/userModel.js";
 
 // Global variables
 const currency = 'eur'
-const DeliveryCharge = 10
+const DeliveryCharge = 5
 // Stripe import
-import Stripe from "Stripe";
+import Stripe from "stripe";
 
 // Razorpay import
 import razorpay from "razorpay";
